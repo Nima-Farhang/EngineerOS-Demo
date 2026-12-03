@@ -180,6 +180,20 @@ source hashes. The recorded 2026-08-14 run passed 4 baseline and 11 DEMO-001
 tests with authoritative source unchanged. This is isolated temporary validation
 only—not transfer or deployment—and still requires human confirmation.
 
+## Explorer agents and local tooling
+
+The workstation also includes two optional read-only explorer roles, backed by
+deterministic Python commands: [documentation and database explorers](EngineerOS/.agents/README.md).
+They operate on bundled fictional documentation and a human-approved synthetic
+SQLite database, with no cloud accounts or external services.
+
+Prepare an isolated environment using [local development setup](EngineerOS/.dev/README.md):
+
+```sh
+python EngineerOS/.dev/setup_dev.py
+python EngineerOS/.dev/setup_dev.py --check
+```
+
 ## Quality gates
 
 The standard-library repository validator checks:
