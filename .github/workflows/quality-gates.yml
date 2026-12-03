@@ -3,7 +3,7 @@ name: Quality gates
 on:
   pull_request:
   push:
-    branches: [main]
+    branches: [master]
 
 permissions:
   contents: read
@@ -23,3 +23,5 @@ jobs:
       - name: Run authoritative sample-project tests
         working-directory: Sample-Projects/commerce-risk
         run: python -m unittest discover -s tests -v
+      - name: Run explorer smoke tests
+        run: python -m unittest discover -s EngineerOS/scripts/tests -v
