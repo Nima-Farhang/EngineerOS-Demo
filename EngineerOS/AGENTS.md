@@ -32,3 +32,7 @@ be fictional and independently written for this repository.
 - Stop at required human checkpoints.
 
 See `EngineerOS/WORKFLOW.md` for the canonical mode and lifecycle vocabulary.
+
+## Explorer roles
+
+For an explicitly requested read-only exploration, consult [the explorer instructions](.agents/README.md). These roles do not override the workstation rules or human checkpoints. Use only synthetic sources.
